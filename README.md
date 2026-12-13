@@ -1,5 +1,7 @@
 # Sistema de Gestão para Comércio e Assistência Técnica
 
+![Tela de gestao](gestao.png)
+
 Sistema para lojas que vendem e prestam assistência técnica controlarem, em um só lugar, clientes, estoque, ordens de serviço e financeiro — sem papel, planilha solta ou equipamento esquecido na prateleira.
 
 ## O problema
